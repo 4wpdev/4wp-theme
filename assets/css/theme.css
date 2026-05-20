@@ -1,0 +1,49 @@
+/**
+ * 4WP Theme — front + editor parity for preset-based patterns.
+ * Relies on theme.json CSS variables; fallbacks match default palette.
+ */
+
+.has-text-align-center {
+	text-align: center;
+}
+
+.wp-block-button__link.wp-element-button {
+	display: inline-block;
+	text-decoration: none;
+	border-radius: 4px;
+	padding: 0.75em 1.5em;
+	font-weight: 600;
+}
+
+.has-accent-background-color,
+.wp-block-button__link.has-accent-background-color {
+	background-color: var(--wp--preset--color--accent, #2563eb) !important;
+}
+
+.has-base-color,
+.wp-block-button__link.has-base-color {
+	color: var(--wp--preset--color--base, #ffffff) !important;
+}
+
+.has-muted-color {
+	color: var(--wp--preset--color--muted, #5c5c5c) !important;
+}
+
+.has-contrast-color {
+	color: var(--wp--preset--color--contrast, #1a1a1a) !important;
+}
+
+.has-base-background-color {
+	background-color: var(--wp--preset--color--base, #ffffff) !important;
+}
+
+.wp-block-buttons.is-content-justification-center,
+.wp-block-buttons[style*="justify-content:center"] {
+	justify-content: center;
+}
+
+.wp-block-group.alignwide {
+	max-width: var(--wp--style--global--wide-size, 1200px);
+	margin-left: auto;
+	margin-right: auto;
+}

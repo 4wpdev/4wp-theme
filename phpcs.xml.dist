@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<ruleset name="4WP Theme">
+	<description>PHPCS (WordPress) for 4wp-theme PHP sources.</description>
+
+	<config name="testVersion" value="7.4-"/>
+
+	<file>functions.php</file>
+	<file>index.php</file>
+	<file>src</file>
+	<file>patterns</file>
+
+	<exclude-pattern>vendor/*</exclude-pattern>
+
+	<rule ref="WordPress"/>
+	<rule ref="WordPress.Files.FileName.InvalidClassFileName">
+		<severity>0</severity>
+	</rule>
+	<!-- PSR-4 class file names under src/. -->
+	<rule ref="WordPress.Files.FileName.NotHyphenatedLowercase">
+		<exclude-pattern>src/*</exclude-pattern>
+	</rule>
+</ruleset>
